@@ -11,12 +11,6 @@
                 logRefusedPackets = true;
                 interfaces =
 		{
-                        # for default virt-manager network dns port
-                        # 7890 and 7891 for proxy
-                        virbr0 = {
-                                allowedTCPPorts = [ 7890 7891 ];
-                                allowedUDPPorts = [ 53 67 7890 7891 ];
-                            };
 			wlp0s20f3 = {
                                                 # 5901 for wayvnc
                                                 # 7890 7891 for clash
@@ -25,11 +19,17 @@
                 		allowedTCPPorts = [ 5900 5901 7890 7891 8080 53317 ];
                 		allowedUDPPorts = [ 7890 7891 ];
 			};
+
+            enp45s0u2u4 = {
+                                                # 5901 for wayvnc
+                                                # 7890 7891 for clash
+                                                # 53317 for localsend
+                                                # 8080 opened for test
+                		allowedTCPPorts = [ 5900 5901 7890 7891 8080 53317 ];
+                		allowedUDPPorts = [ 7890 7891 ];
+                };
                     };
-		    trustedInterfaces = [ "tailscale0" ];
-                    # 5901 for wayvnc
-                    # 53317 for localsend_app
-                    # 7890 for local clash proxy lan enable
+		    trustedInterfaces = [ "tailscale0" "virbr0" ];
             };
         nat = {
                 enable = true;
