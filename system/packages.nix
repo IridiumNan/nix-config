@@ -59,5 +59,8 @@
     obs-studio
 
     wireshark
+
+    # vncviwer
+    tigervnc
   ];
 }
