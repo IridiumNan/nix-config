@@ -43,6 +43,9 @@
 
     # flash card manager
     anki
+
+    # video cut
+    losslesscut-bin
   ];
     services.kdeconnect = {
         enable = true;
