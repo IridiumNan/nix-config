@@ -62,5 +62,10 @@
 
     # vncviwer
     tigervnc
+
+    # picutre viewer
+    imv
+    loupe
+
   ];
 }
