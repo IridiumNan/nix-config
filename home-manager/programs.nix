@@ -2,6 +2,9 @@
   programs.git = {
 
         enable = true;
+        lfs.enable = true;
+        # prevent automatic downloading of large files during clone.
+        # lsf.skipSmudge = true;
         settings = {
             init.defaultBranch = "main";
             user = {

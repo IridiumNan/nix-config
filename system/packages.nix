@@ -11,6 +11,7 @@
     # use original nvim
     neovim
     git
+    git-lfs
     nodejs
     pavucontrol
     socat
